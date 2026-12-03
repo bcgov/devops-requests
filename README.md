@@ -1,7 +1,8 @@
 ## DevOps Requests
 
-> [!WARNING]
+> [!IMPORTANT]
 > SonarCloud and GitHub requests have moved to the [DevX JSM portal](https://citz-do.atlassian.net/servicedesk/customer/portal/2). SonarCloud and GitHub issues created in this [/devops-requests](https://github.com/bcgov/devops-requests) repo are not monitored and will not be actioned.
+> Artifactory, OpenShift PVC backup, and Vault requests are supported by creating an issue in this repo.
 
 We aim to empower teams to fulfill their own requirements and solve their own problems as much as possible!
 However, practically speaking, there are always going to be certain tasks that require elevated privileges to perform.
